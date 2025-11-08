@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <button class="on">Start</button>
+    <div class="main">
+        <div class="calc">
+            <input type="text" name="" placeholder="0" id="inp">
+            <div class="butRow">
+                <button class="off"></button>
+                <button class="end">End</button>
+                <button class="back"> Back</button>
+                <button class="minus" onclick="f('-')"> </button>
+            </div>
+            <div class="butRow">
+                <button onclick="f('1')">1</button>
+                <button onclick="f('2')">2</button>
+                <button onclick="f('3')">3</button>
+                <button class="plus" onclick="f('+')"> </button>
+            </div>
+            <div class="butRow">
+                <button onclick="f('4')">4</button>
+                <button onclick="f('5')">5</button>
+                <button onclick="f('6')">6</button>
+                <button class="divide" onclick="f('/')"> </button>
+            </div>
+            <div class="butRow">
+                <button onclick="f('7')">7</button>
+                <button onclick="f('8')">8</button>
+                <button onclick="f('9')">9</button>
+                <button class="multiply" onclick="f('*')"> </button>
+            </div>
+            <div class="butRow">
+                <button onclick="f('.')">.</button>
+                <button onclick="f('0')">0</button>
+                <button class="equal"></button>
+            </div>
+        </div>
+    </div>
+    <script src="./js/script.js"></script>
+</body>
+</html>
